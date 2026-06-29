@@ -1,0 +1,15 @@
+Feature,Importance
+NumCatalogPurchases,0.14258952
+TotalSpend,0.13724498
+NumWebVisitsMonth,0.091389865
+Income,0.06876172
+NumStorePurchases,0.06757104
+Teenhome,0.06303466
+Kidhome,0.05930119
+TotalPurchases,0.05742922
+Recency,0.055605967
+Education_enc,0.054602172
+NumWebPurchases,0.053821485
+Marital_enc,0.051174503
+NumDealsPurchases,0.049470093
+Age,0.048003625
